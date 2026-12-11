@@ -57,7 +57,7 @@ export function Login() {
   return (
     <div className="page" style={{ maxWidth: 460 }}>
       <div className="glass card" style={{ padding: 26, marginTop: 20 }}>
-        <img src="/icon.svg" alt="" width="52" style={{ borderRadius: 14, marginBottom: 16 }} />
+        <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" width="52" style={{ borderRadius: 14, marginBottom: 16 }} />
         {stage === 'phone' ? (
           <form className="col" style={{ gap: 14 }} onSubmit={send}>
             <h1 style={{ fontSize: 28 }}>{t('Log in or sign up')}</h1>

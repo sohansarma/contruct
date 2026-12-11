@@ -273,7 +273,7 @@ export function Invoice() {
       <div className="glass card" style={{ padding: 24 }}>
         <div className="row between wrap" style={{ alignItems: 'flex-start' }}>
           <div>
-            <div className="logo"><img src="/icon.svg" alt="" width="28" />{brand.name}</div>
+            <div className="logo"><img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" width="28" />{brand.name}</div>
             <div className="small muted" style={{ marginTop: 6 }}>{brand.legalName}<br />{brand.address}<br />GSTIN: {brand.gstin}</div>
           </div>
           <div className="small" style={{ textAlign: 'right' }}>

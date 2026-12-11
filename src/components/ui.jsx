@@ -276,7 +276,7 @@ export function Header() {
       <header className={`topbar no-print ${COMPACT.test(pathname) ? 'compact' : ''}`}>
         <div className="topbar-inner">
           <Link to="/" className="logo" aria-label={`${brand.name} home`}>
-            <img src="/logo-mark.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}logo-mark.svg`} alt="" />
             <span className="desk-only">{brand.name}</span>
           </Link>
           <button className="loc-btn" onClick={() => setLocOpen(true)}>
@@ -369,7 +369,7 @@ export function Footer() {
   return (
     <footer className="footer no-print">
       <div>
-        <div className="logo" style={{ marginBottom: 8 }}><img src="/icon.svg" alt="" width="26" />{brand.name}</div>
+        <div className="logo" style={{ marginBottom: 8 }}><img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" width="26" />{brand.name}</div>
         <p className="muted small">{brand.tagline}</p>
       </div>
       <div>

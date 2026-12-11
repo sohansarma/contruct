@@ -9,6 +9,7 @@
     "icons": "node scripts/gen-icons.mjs",
     "build": "node scripts/gen-icons.mjs && vite build",
     "preview": "vite preview",
+    "build:showcase": "node scripts/gen-icons.mjs && VITE_ROUTER=memory vite build --base ./ --outDir dist-showcase",
     "test": "vitest run",
     "lint": "eslint src",
     "cap:sync": "vite build && cap sync",
